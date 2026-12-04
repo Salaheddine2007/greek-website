@@ -2253,10 +2253,11 @@
       "keyword": "turkish iptv",
       "volume": 30,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "done",
+      "posted_date": "2026-12-04",
       "post_id": null,
-      "trunk": "general"
+      "trunk": "general",
+      "url": "https://greekiptv.tv/blog/turkish-iptv"
     },
     {
       "keyword": "ultra iptv",
