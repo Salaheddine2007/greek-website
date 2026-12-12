@@ -2458,10 +2458,11 @@
       "keyword": "albania iptv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "done",
+      "posted_date": "2026-12-12",
       "post_id": null,
-      "trunk": "albania-iptv-free"
+      "trunk": "albania-iptv-free",
+      "url": "https://greekiptv.tv/blog/albania-iptv"
     },
     {
       "keyword": "albania iptv url",
