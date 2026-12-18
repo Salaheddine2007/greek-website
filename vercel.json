@@ -1,27 +1,481 @@
 {
+  "redirects": [
+    {
+      "source": "/blog/greek-iptv-m3u-playlist",
+      "destination": "/blog/greek-iptv-m3u",
+      "permanent": true
+    },
+    {
+      "source": "/blog/greek-iptv-m3u-github",
+      "destination": "/blog/greek-iptv-m3u",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-greek-m3u",
+      "destination": "/blog/greek-iptv-m3u",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-m3u-greek",
+      "destination": "/blog/greek-iptv-m3u",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-greek-list",
+      "destination": "/blog/greek-iptv-m3u",
+      "permanent": true
+    },
+    {
+      "source": "/blog/free-greek-iptv-github",
+      "destination": "/blog/greek-iptv-m3u",
+      "permanent": true
+    },
+    {
+      "source": "/blog/greek-free-iptv",
+      "destination": "/blog/greek-iptv-free",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ellinika-kanalia-iptv",
+      "destination": "/blog/ellinikh-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/elliniko-iptv",
+      "destination": "/blog/ellinikh-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kalytero-iptv",
+      "destination": "/blog/ellinikh-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kalyteri-iptv",
+      "destination": "/blog/ellinikh-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/to-kalytero-iptv",
+      "destination": "/blog/ellinikh-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kanalia-iptv",
+      "destination": "/blog/ellinikh-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-greece",
+      "destination": "/blog/iptv-greek-channels",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-ellada",
+      "destination": "/blog/iptv-greek-channels",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-greek-iptv",
+      "destination": "/blog/greek-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/greek-iptv-provider",
+      "destination": "/blog/greek-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smarters",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smarter-pro",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smarters-download",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smarters-player",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smarters-pro-apk",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smarters-pro-for-lg-smart-tv",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smarters-pro-login",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smarters-pro-windows",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/smarters-iptv",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/smarters-iptv-pro",
+      "destination": "/blog/iptv-smarters-pro",
+      "permanent": true
+    },
+    {
+      "source": "/blog/smart-iptv-activation",
+      "destination": "/blog/smart-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/smart-iptv-apk-download",
+      "destination": "/blog/smart-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/smart-iptv-list",
+      "destination": "/blog/smart-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/smart-iptv-player",
+      "destination": "/blog/smart-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smart",
+      "destination": "/blog/smart-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-free-test",
+      "destination": "/blog/iptv-free-trial",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-teste",
+      "destination": "/blog/iptv-free-trial",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-dorean-dokimi",
+      "destination": "/blog/iptv-free-trial",
+      "permanent": true
+    },
+    {
+      "source": "/blog/instant-iptv-trial",
+      "destination": "/blog/iptv-free-trial",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-link",
+      "destination": "/blog/iptv-links",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-source",
+      "destination": "/blog/iptv-links",
+      "permanent": true
+    },
+    {
+      "source": "/blog/m3u8-iptv-list",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-mu3-list",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-list",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-iptv-list",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-server-list",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/free-iptv-m3u-list",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/m3u-iptv",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/m3u-iptv-free",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-m3u-free",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-m3u-list",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-m3u-github",
+      "destination": "/blog/playlist-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-providers",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-provider-legal",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-suppliers",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-iptv-service",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-iptv",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cheapest-iptv-provider",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-the-best",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-premium",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/paid-iptv",
+      "destination": "/blog/provider-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-player-for-pc",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/windows-iptv-player",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-for-windows",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-for-windows-10",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-windows",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-windows-7",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-iptv-player-for-windows",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-free-iptv-player-for-windows",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-pro-apk",
+      "destination": "/blog/iptv-player-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-iptv-android",
+      "destination": "/blog/best-iptv-player-android",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-android-tv-iptv-player",
+      "destination": "/blog/best-iptv-player-android",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-iptv-player-for-android-tv-box",
+      "destination": "/blog/best-iptv-player-android",
+      "permanent": true
+    },
+    {
+      "source": "/blog/android-iptv",
+      "destination": "/blog/best-iptv-player-android",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-apk-for-iptv",
+      "destination": "/blog/best-iptv-player-android",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-core-apk",
+      "destination": "/blog/best-iptv-player-android",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-player",
+      "destination": "/blog/iptv-stream-player",
+      "permanent": true
+    },
+    {
+      "source": "/blog/online-iptv-player",
+      "destination": "/blog/iptv-stream-player",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-stream",
+      "destination": "/blog/iptv-stream-player",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-streamer",
+      "destination": "/blog/iptv-stream-player",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-extreme",
+      "destination": "/blog/extreme-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-extreme-eu",
+      "destination": "/blog/extreme-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-extreme-pro",
+      "destination": "/blog/extreme-iptv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ultimate-iptv",
+      "destination": "/blog/ultimate-iptv-ote-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-cosmote-nova",
+      "destination": "/blog/ultimate-iptv-ote-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-cosmote-sport",
+      "destination": "/blog/ultimate-iptv-ote-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-nova-greece",
+      "destination": "/blog/ultimate-iptv-ote-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vodafone-iptv",
+      "destination": "/blog/ultimate-iptv-ote-tv",
+      "permanent": true
+    }
+  ],
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        {"key": "X-Content-Type-Options", "value": "nosniff"},
-        {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
-        {"key": "X-Frame-Options", "value": "SAMEORIGIN"},
-        {"key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://admin-hub.eddinesalah2007.workers.dev; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://raw.githubusercontent.com https://api.github.com https://admin-hub.eddinesalah2007.workers.dev; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"}
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://admin-hub.eddinesalah2007.workers.dev; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://raw.githubusercontent.com https://api.github.com https://admin-hub.eddinesalah2007.workers.dev; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+        }
       ]
     },
     {
       "source": "/blog/:path*",
-      "headers": [{"key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400"}]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
     },
     {
       "source": "/assets/:path*",
-      "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/",
-      "headers": [{"key": "Cache-Control", "value": "public, max-age=1800, stale-while-revalidate=86400"}]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=1800, stale-while-revalidate=86400"
+        }
+      ]
     }
   ]
 }
