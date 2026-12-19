@@ -1,0 +1,9 @@
+# Greek IPTV
+> Greek-language IPTV subscription service for Greek viewers in Greece and abroad. Plans from EUR 10.99/month (1 device); support via WhatsApp.
+
+## Key pages
+- Homepage: https://greekiptv.tv/
+- Channels: https://greekiptv.tv/channels
+- FAQ: https://greekiptv.tv/faq
+- Setup tutorial: https://greekiptv.tv/tutorial
+- Guides: https://greekiptv.tv/blog/
